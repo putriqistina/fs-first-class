@@ -1,0 +1,58 @@
+<?php
+
+    /*DFP40443: Full Stack Web Development
+    Activity: My First PHP Script
+    Name: Putri
+    */
+
+    // This line prints a message to the browser
+    echo "Hello World!";
+
+    # you can include HTML tags inside echo
+    echo "<h1>Welcome to my PHP Programming</h1>";
+    echo "<br>";
+    echo "<h2>Selamat Datang</h2>";
+
+    $name = "Putri";
+    $umur = 19;
+    $berat = 50;
+    $isStudent = true;
+
+    //Display output
+    echo $name ."<br>"; 
+    echo $berat ."<br>";
+    echo $isStudent ."<br>";
+
+    $name = "Putri";
+
+    echo "Name $name" ."<br>"; //produces --Name Putri
+    echo 'Name $name' ."<br>"; //produces --Name $nama
+
+    //Define constant
+    define("SITE_URL", "https://pkt.mypolycc.edu.my");
+
+    //Using Constant
+    echo 'Thank you for visitng - ' . SITE_URL ."<br>";
+
+    //1. Defining a Constant ( Fixed VALUE)
+    define("TAX_RATE", 0.06); //6% Sales Tax
+    
+    //2. Declaraing Variables ( Can Changes)
+    $itemName = "Laptop";
+    $price = 2500;
+
+    $itemName = "Keyboard";
+    $price = 15;
+
+    //3. Calculation
+    $totalTax = $price * TAX_RATE;
+    $totalPrice = $price + $totalTax;
+
+    //4. Output
+    echo "Item: " . $itemName . "<br>";
+    echo "Base Price: RM " . $price . "<br>";
+    echo "Total with Tax: RM " . $totalPrice;
+?>
+
+
+
