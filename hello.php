@@ -8,18 +8,20 @@
     // This line prints a message to the browser
     echo "Hello Putri!";
 
-    # you can include HTML tags inside echo
-    echo "<h1>Welcome to my PHP Programming</h1>";
-    echo "<br>";
-    echo "<h2>Selamat Datang</h2>";
-
     $name = "Putri";
     $umur = 19;
     $berat = 50;
     $isStudent = true;
 
+    # you can include HTML tags inside echo
+    echo "<h1>Welcome to my Full Stack Web Development Class</h1>";
+    echo "<br>";
+    echo "<h2>Selamat Datang</h2>";
+
+    echo "<hr>";
+
     //Display output
-    echo $name ."<br>"; 
+    echo $umur ."<br>"; 
     echo $berat ."<br>";
     echo $isStudent ."<br>";
 
@@ -28,11 +30,8 @@
     echo "Name $name" ."<br>"; //produces --Name Putri
     echo 'Name $name' ."<br>"; //produces --Name $nama
 
-    //Define constant
-    define("SITE_URL", "https://pkt.mypolycc.edu.my");
-
-    //Using Constant
-    echo 'Thank you for visitng - ' . SITE_URL ."<br>";
+    echo "<hr>";
+    echo "<h3>Variable vs Constant</h3>";
 
     //1. Defining a Constant ( Fixed VALUE)
     define("TAX_RATE", 0.06); //6% Sales Tax
@@ -52,6 +51,14 @@
     echo "Item: " . $itemName . "<br>";
     echo "Base Price: RM " . $price . "<br>";
     echo "Total with Tax: RM " . $totalPrice;
+
+    echo "<hr>";
+
+    //Define constant
+    define("SITE_URL", "https://pkt.mypolycc.edu.my");
+
+    //Using Constant
+    echo 'Thank you for visitng - ' . SITE_URL ."<br>";
 ?>
 
 
