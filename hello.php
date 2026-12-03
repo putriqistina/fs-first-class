@@ -6,7 +6,7 @@
     */
 
     // This line prints a message to the browser
-    echo "Hello World!";
+    echo "Hello Putri!";
 
     # you can include HTML tags inside echo
     echo "<h1>Welcome to my PHP Programming</h1>";
